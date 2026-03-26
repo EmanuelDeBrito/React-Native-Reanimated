@@ -3,11 +3,12 @@ import { FirstAnimation } from "../components/first-animation"
 import { DynamicStyle } from "../components/dynamic-style"
 import { AnimationMovimentation } from "../components/animation-movimentation"
 import { RandomSize } from "../components/random-size"
+import { TimingAnimation } from "../components/timing-animation"
 
 const Screen = () => {
     return(
         <SafeAreaView style={styles.container}>
-            <RandomSize />
+            <TimingAnimation />
         </SafeAreaView>
     )
 }
