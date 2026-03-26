@@ -1,10 +1,11 @@
 import { SafeAreaView, StyleSheet } from "react-native"
 import { FirstAnimation } from "../components/first-animation"
+import { DynamicStyle } from "../components/dynamic-style"
 
 const Screen = () => {
     return(
         <SafeAreaView style={styles.container}>
-            <FirstAnimation />
+            <DynamicStyle />
         </SafeAreaView>
     )
 }
